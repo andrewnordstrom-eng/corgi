@@ -65,7 +65,7 @@
     "pino": "^9.5.0",
     "wink-eng-lite-web-model": "^1.8.1",
     "wink-nlp": "^2.4.0",
-    "ws": "^8.20.1",
+    "ws": "^8.23.2",
     "zod": "3.25.76",
     "zod-to-json-schema": "^3.25.2"
   },
